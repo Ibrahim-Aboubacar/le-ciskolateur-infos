@@ -1,1 +1,1 @@
-{"rate": {"value": 200,"updated_at": "26 décembre 2026 @ 05:43:05","rateCountStart": 101,"userActivityServer" : "https://slim-app.test/user-activity.php","agentNumber": "+233544621369"},"app_update": {"current_version": "1.1.1","updated_at": "19/07/2024", "desc": "/1.1.1/description.md"}}
+{"rate": {"value": 201,"updated_at": "28 décembre 2026 @ 19:46:19","rateCountStart": 128,"userActivityServer" : "https://slim-app.test/user-activity.php","agentNumber": "+233544621369"},"app_update": {"current_version": "1.1.1","updated_at": "19/07/2024", "desc": "/1.1.1/description.md"}}
